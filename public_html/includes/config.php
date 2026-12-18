@@ -19,14 +19,14 @@ define('SHOW_AFFILIATE_DISCLOSURE', false);
 
 // --- External links ---
 define('WHATSAPP_URL', 'https://whatsapp.com/channel/0029VbBMmo9Fi8xUGXmhl23m');
-define('APK_DOWNLOAD_URL', 'https://mlbbonus.fun/cm/?tag=d_4088679m_2170c_promocodeCIPAF&site=4088679&ad=2170&r=registration');
+define('APK_DOWNLOAD_URL', 'https://refpa3665.com/L?tag=d_6484198m_2170c_&site=6484198&ad=2170');
 
 // --- Affiliate platform links ---
 define('ONEXBET_WEBSITE_URL', 'https://1xbet.cm/fr/registration');
 define('ONEXBET_APP_URL', 'https://1xbet.cm/fr/registration');
 define('MEGAPARI_WEBSITE_URL', 'https://rboss1.megapari-983300.com');
 define('MEGAPARI_APP_URL', 'https://rboss1.megapari-983300.com');
-define('MELBET_WEBSITE_URL', 'https://mlbbonus.fun/cm/?tag=d_4088679m_2170c_promocodeCIPAF&site=4088679&ad=2170&r=registration');
+define('MELBET_WEBSITE_URL', 'https://refpa3665.com/L?tag=d_6484198m_2170c_&site=6484198&ad=2170');
 define('TUTORIAL_VIDEO_URL', '#'); // unused: nothing reads the pickers' data-href
 
 // --- Walkthrough video ---
@@ -44,7 +44,7 @@ define('DEPOSIT_AMOUNT', '$10 (3000 FCFA)');
 // --- Promo codes (blank until real codes exist — the pill only renders when set) ---
 define('ONEXBET_PROMO_CODE', 'RBOSS1');
 define('MEGAPARI_PROMO_CODE', 'RBOSS1');
-define('MELBET_PROMO_CODE', 'CIPAF');
+define('MELBET_PROMO_CODE', '42HP');
 
 // --- Supported languages ---
 $SUPPORTED_LANGS = [
